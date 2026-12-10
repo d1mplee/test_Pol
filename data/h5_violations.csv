@@ -101487,3 +101487,5 @@ ts,event_slug,check,strong_slug,weak_slug,bid_strong,ask_weak,gross_gap,net_gap,
 2026-12-09T20:50:45+00:00,ucl-ars-rma-2026-12-09-more-markets,over_ladder,ucl-ars-rma-2026-12-09-total-3pt5,ucl-ars-rma-2026-12-09-total-2pt5,0.999,0.998,0.001,0.0007,50.0,0.001,True,True
 2026-12-09T20:50:45+00:00,ucl-ars-rma-2026-12-09-more-markets,over_ladder,ucl-ars-rma-2026-12-09-total-4pt5,ucl-ars-rma-2026-12-09-total-2pt5,0.999,0.998,0.001,0.0007,50.0,0.001,True,True
 2026-12-09T20:50:45+00:00,ucl-ars-rma-2026-12-09-more-markets,over_ladder,ucl-ars-rma-2026-12-09-total-5pt5,ucl-ars-rma-2026-12-09-total-2pt5,0.999,0.998,0.001,0.0007,50.0,0.001,True,True
+2026-12-10T15:12:39+00:00,dota2-ty-1win-2026-12-10,over_ladder,dota2-ty-1win-2026-12-10-game1-kill-over-55pt5,dota2-ty-1win-2026-12-10-game1-kill-over-50pt5,0.02,0.01,0.01,0.007,20.0,,False,True
+2026-12-10T19:24:02+00:00,dota2-ty-1win-2026-12-10,over_ladder,dota2-ty-1win-2026-12-10-game1-kill-over-55pt5,dota2-ty-1win-2026-12-10-game1-kill-over-50pt5,0.18,0.001,0.179,0.1714,6.0,,False,True
