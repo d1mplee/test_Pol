@@ -101484,3 +101484,6 @@ ts,event_slug,check,strong_slug,weak_slug,bid_strong,ask_weak,gross_gap,net_gap,
 2026-12-09T08:09:47+00:00,ja2-imb-oit-2026-12-06-more-markets,cover_ladder,ja2-imb-oit-2026-12-06-spread-home-3pt5,ja2-imb-oit-2026-12-06-spread-home-1pt5,0.499,0.49,0.009,-0.006,30.0,,,
 2026-12-09T08:09:47+00:00,ja2-imb-oit-2026-12-06-more-markets,cover_ladder,ja2-imb-oit-2026-12-06-spread-away-3pt5,ja2-imb-oit-2026-12-06-spread-away-1pt5,0.499,0.49,0.009,-0.006,15.0,,,
 2026-12-09T08:09:47+00:00,ja2-imb-oit-2026-12-06-more-markets,cover_ladder,ja2-imb-oit-2026-12-06-spread-away-3pt5,ja2-imb-oit-2026-12-06-spread-away-2pt5,0.499,0.493,0.006,-0.009,15.0,,,
+2026-12-09T20:50:45+00:00,ucl-ars-rma-2026-12-09-more-markets,over_ladder,ucl-ars-rma-2026-12-09-total-3pt5,ucl-ars-rma-2026-12-09-total-2pt5,0.999,0.998,0.001,0.0007,50.0,0.001,True,True
+2026-12-09T20:50:45+00:00,ucl-ars-rma-2026-12-09-more-markets,over_ladder,ucl-ars-rma-2026-12-09-total-4pt5,ucl-ars-rma-2026-12-09-total-2pt5,0.999,0.998,0.001,0.0007,50.0,0.001,True,True
+2026-12-09T20:50:45+00:00,ucl-ars-rma-2026-12-09-more-markets,over_ladder,ucl-ars-rma-2026-12-09-total-5pt5,ucl-ars-rma-2026-12-09-total-2pt5,0.999,0.998,0.001,0.0007,50.0,0.001,True,True
