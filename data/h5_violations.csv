@@ -103928,3 +103928,15 @@ ts,event_slug,check,strong_slug,weak_slug,bid_strong,ask_weak,gross_gap,net_gap,
 2026-12-15T15:18:04+00:00,cze1-fkj-bop-2026-12-13-more-markets,over_ladder,cze1-fkj-bop-2026-12-13-total-6pt5,cze1-fkj-bop-2026-12-13-total-4pt5,0.499,0.49,0.009,-0.006,12.0,,,
 2026-12-15T15:18:25+00:00,cze1-fkj-bop-2026-12-13-more-markets,over_ladder,cze1-fkj-bop-2026-12-13-total-6pt5,cze1-fkj-bop-2026-12-13-total-4pt5,0.499,0.49,0.009,-0.006,12.0,,,
 2026-12-15T15:18:46+00:00,cze1-fkj-bop-2026-12-13-more-markets,over_ladder,cze1-fkj-bop-2026-12-13-total-6pt5,cze1-fkj-bop-2026-12-13-total-4pt5,0.499,0.49,0.009,-0.006,12.0,,,
+2026-12-16T05:57:52+00:00,nba-den-por-2026-12-15,cover_ladder,nba-den-por-2026-12-15-spread-home-7pt5,nba-den-por-2026-12-15-spread-home-5pt5,0.01,0.009,0.001,-0.0009,5.0,,,
+2026-12-16T05:58:13+00:00,nba-den-por-2026-12-15,cover_ladder,nba-den-por-2026-12-15-spread-home-7pt5,nba-den-por-2026-12-15-spread-home-3pt5,0.01,0.009,0.001,-0.0009,5.0,,,
+2026-12-16T05:58:13+00:00,nba-den-por-2026-12-15,cover_ladder,nba-den-por-2026-12-15-spread-home-7pt5,nba-den-por-2026-12-15-spread-home-5pt5,0.01,0.009,0.001,-0.0009,5.0,,,
+2026-12-16T05:58:34+00:00,nba-den-por-2026-12-15,cover_ladder,nba-den-por-2026-12-15-spread-home-7pt5,nba-den-por-2026-12-15-spread-home-3pt5,0.01,0.008,0.002,0.0002,5.0,,False,True
+2026-12-16T05:58:34+00:00,nba-den-por-2026-12-15,cover_ladder,nba-den-por-2026-12-15-spread-home-7pt5,nba-den-por-2026-12-15-spread-home-5pt5,0.01,0.009,0.001,-0.0009,5.0,,,
+2026-12-16T06:14:22+00:00,nba-den-por-2026-12-15,spread_implies_ml,nba-den-por-2026-12-15-spread-home-1pt5,nba-den-por-2026-12-15,0.01,0.008,0.002,0.0002,6.0,0.002,True,True
+2026-12-16T06:14:48+00:00,nba-den-por-2026-12-15,spread_implies_ml,nba-den-por-2026-12-15-spread-home-1pt5,nba-den-por-2026-12-15,0.01,0.008,0.002,0.0002,6.0,0.002,True,True
+2026-12-16T06:15:14+00:00,nba-den-por-2026-12-15,spread_implies_ml,nba-den-por-2026-12-15-spread-home-1pt5,nba-den-por-2026-12-15,0.01,0.008,0.002,0.0002,6.0,0.002,True,True
+2026-12-16T06:30:39+00:00,nba-den-por-2026-12-15,cover_ladder,nba-den-por-2026-12-15-spread-away-2pt5,nba-den-por-2026-12-15-spread-away-1pt5,0.993,0.99,0.003,0.0013,4.0,0.003,True,True
+2026-12-16T06:33:53+00:00,nba-den-por-2026-12-15,cover_ladder,nba-den-por-2026-12-15-spread-away-2pt5,nba-den-por-2026-12-15-spread-away-1pt5,0.993,0.99,0.003,0.0013,4.0,0.003,True,True
+2026-12-16T06:47:53+00:00,nba-den-por-2026-12-15,spread_implies_ml,nba-den-por-2026-12-15-spread-away-2pt5,nba-den-por-2026-12-15,0.993,0.992,0.001,-0.0005,100.0,,,
+2026-12-16T06:48:37+00:00,nba-den-por-2026-12-15,spread_implies_ml,nba-den-por-2026-12-15-spread-away-3pt5,nba-den-por-2026-12-15,0.997,0.996,0.001,0.0003,44.7,-0.011,False,True
