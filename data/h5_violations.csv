@@ -104554,3 +104554,12 @@ ts,event_slug,check,strong_slug,weak_slug,bid_strong,ask_weak,gross_gap,net_gap,
 2026-12-19T07:49:16+00:00,enl-wok-eas-2026-12-19-more-markets,over_ladder,enl-wok-eas-2026-12-19-total-8pt5,enl-wok-eas-2026-12-19-total-7pt5,0.03,0.024,0.006,0.0007,14.0,0.006,True,True
 2026-12-19T07:49:43+00:00,enl-wok-eas-2026-12-19-more-markets,over_ladder,enl-wok-eas-2026-12-19-total-8pt5,enl-wok-eas-2026-12-19-total-7pt5,0.03,0.024,0.006,0.0007,14.0,0.006,True,True
 2026-12-19T07:50:31+00:00,enl-wok-eas-2026-12-19-more-markets,over_ladder,enl-wok-eas-2026-12-19-total-8pt5,enl-wok-eas-2026-12-19-total-7pt5,0.03,0.029,0.001,-0.0047,25.0,,,
+2026-12-19T13:49:34+00:00,epl-bre-new-2026-12-19-more-markets,cover_ladder,epl-bre-new-2026-12-19-spread-home-5pt5,epl-bre-new-2026-12-19-spread-home-1pt5,0.02,0.001,0.019,0.0169,50.0,0.019,True,True
+2026-12-19T13:49:34+00:00,epl-bre-new-2026-12-19-more-markets,cover_ladder,epl-bre-new-2026-12-19-spread-home-5pt5,epl-bre-new-2026-12-19-spread-home-2pt5,0.02,0.001,0.019,0.0169,50.0,0.019,True,True
+2026-12-19T13:49:34+00:00,epl-bre-new-2026-12-19-more-markets,cover_ladder,epl-bre-new-2026-12-19-spread-home-5pt5,epl-bre-new-2026-12-19-spread-home-3pt5,0.02,0.009,0.011,0.0081,50.0,0.011,True,True
+2026-12-19T13:50:01+00:00,epl-bre-new-2026-12-19-more-markets,cover_ladder,epl-bre-new-2026-12-19-spread-home-5pt5,epl-bre-new-2026-12-19-spread-home-1pt5,0.02,0.001,0.019,0.0169,50.0,0.019,True,True
+2026-12-19T13:50:01+00:00,epl-bre-new-2026-12-19-more-markets,cover_ladder,epl-bre-new-2026-12-19-spread-home-5pt5,epl-bre-new-2026-12-19-spread-home-2pt5,0.02,0.001,0.019,0.0169,50.0,0.019,True,True
+2026-12-19T13:50:01+00:00,epl-bre-new-2026-12-19-more-markets,cover_ladder,epl-bre-new-2026-12-19-spread-home-5pt5,epl-bre-new-2026-12-19-spread-home-3pt5,0.02,0.009,0.011,0.0081,5.0,0.011,True,True
+2026-12-19T16:58:19+00:00,nfl-sea-phi-2026-12-19,cover_ladder,nfl-sea-phi-2026-12-19-1h-spread-away-2pt5,nfl-sea-phi-2026-12-19-1h-spread-away-1pt5,0.7,0.69,0.01,-0.005,5.0,,,
+2026-12-19T16:58:41+00:00,nfl-sea-phi-2026-12-19,cover_ladder,nfl-sea-phi-2026-12-19-1h-spread-away-2pt5,nfl-sea-phi-2026-12-19-1h-spread-away-1pt5,0.7,0.69,0.01,-0.005,5.0,,,
+2026-12-19T16:59:03+00:00,nfl-sea-phi-2026-12-19,cover_ladder,nfl-sea-phi-2026-12-19-1h-spread-away-2pt5,nfl-sea-phi-2026-12-19-1h-spread-away-1pt5,0.7,0.69,0.01,-0.005,5.0,,,
