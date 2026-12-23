@@ -110093,3 +110093,14 @@ ts,event_slug,check,strong_slug,weak_slug,bid_strong,ask_weak,gross_gap,net_gap,
 2026-12-23T02:37:28+00:00,nhl-bos-nyi-2026-12-22,spread_implies_ml,nhl-bos-nyi-2026-12-22-spread-home-1pt5,nhl-bos-nyi-2026-12-22,0.99,0.988,0.002,-0.0002,10.0,,,
 2026-12-23T03:45:42+00:00,cfb-arzst-wash-2026-12-22,spread_implies_ml,cfb-arzst-wash-2026-12-22-spread-home-1pt5,cfb-arzst-wash-2026-12-22,0.97,0.967,0.003,-0.0031,19.6,,,
 2026-12-23T03:59:01+00:00,cfb-arzst-wash-2026-12-22,over_ladder,cfb-arzst-wash-2026-12-22-total-49pt5,cfb-arzst-wash-2026-12-22-total-47pt5,0.999,0.997,0.002,0.0016,5.0,0.003,True,True
+2026-12-23T05:57:16+00:00,nba-dal-gsw-2026-12-22,cover_ladder,nba-dal-gsw-2026-12-22-spread-away-24pt5,nba-dal-gsw-2026-12-22-spread-away-22pt5,0.006,0.001,0.005,0.0043,5.0,,False,True
+2026-12-23T06:24:01+00:00,cbb-alast-hawaii-2026-12-22,spread_implies_ml,cbb-alast-hawaii-2026-12-22-spread-away-1pt5,cbb-alast-hawaii-2026-12-22,0.007,0.006,0.001,-0.0003,5.0,,,
+2026-12-23T06:24:22+00:00,cbb-alast-hawaii-2026-12-22,spread_implies_ml,cbb-alast-hawaii-2026-12-22-spread-away-1pt5,cbb-alast-hawaii-2026-12-22,0.007,0.005,0.002,0.0008,5.0,0.002,True,True
+2026-12-23T06:24:48+00:00,cbb-alast-hawaii-2026-12-22,spread_implies_ml,cbb-alast-hawaii-2026-12-22-spread-away-1pt5,cbb-alast-hawaii-2026-12-22,0.007,0.004,0.003,0.0019,5.0,0.003,True,True
+2026-12-23T06:25:13+00:00,cbb-alast-hawaii-2026-12-22,spread_implies_ml,cbb-alast-hawaii-2026-12-22-spread-away-1pt5,cbb-alast-hawaii-2026-12-22,0.007,0.005,0.002,0.0008,5.0,0.002,True,True
+2026-12-23T06:25:59+00:00,cbb-alast-hawaii-2026-12-22,spread_implies_ml,cbb-alast-hawaii-2026-12-22-spread-away-1pt5,cbb-alast-hawaii-2026-12-22,0.007,0.006,0.001,-0.0003,5.0,,,
+2026-12-23T06:26:20+00:00,cbb-alast-hawaii-2026-12-22,spread_implies_ml,cbb-alast-hawaii-2026-12-22-spread-away-1pt5,cbb-alast-hawaii-2026-12-22,0.007,0.006,0.001,-0.0003,5.0,,,
+2026-12-23T06:26:40+00:00,cbb-alast-hawaii-2026-12-22,spread_implies_ml,cbb-alast-hawaii-2026-12-22-spread-away-1pt5,cbb-alast-hawaii-2026-12-22,0.007,0.006,0.001,-0.0003,5.0,,,
+2026-12-23T06:27:01+00:00,cbb-alast-hawaii-2026-12-22,spread_implies_ml,cbb-alast-hawaii-2026-12-22-spread-away-1pt5,cbb-alast-hawaii-2026-12-22,0.007,0.006,0.001,-0.0003,5.0,,,
+2026-12-23T06:27:21+00:00,cbb-alast-hawaii-2026-12-22,spread_implies_ml,cbb-alast-hawaii-2026-12-22-spread-away-1pt5,cbb-alast-hawaii-2026-12-22,0.007,0.006,0.001,-0.0003,5.0,,,
+2026-12-23T06:29:05+00:00,cbb-alast-hawaii-2026-12-22,spread_implies_ml,cbb-alast-hawaii-2026-12-22-spread-away-1pt5,cbb-alast-hawaii-2026-12-22,0.007,0.005,0.002,0.0008,5.0,0.003,True,True
