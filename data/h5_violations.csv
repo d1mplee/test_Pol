@@ -110250,3 +110250,6 @@ ts,event_slug,check,strong_slug,weak_slug,bid_strong,ask_weak,gross_gap,net_gap,
 2026-12-24T03:57:57+00:00,nba-den-lal-2026-12-23,over_ladder,nba-den-lal-2026-12-23-1h-total-119pt5,nba-den-lal-2026-12-23-1h-total-117pt5,0.976,0.969,0.007,0.0017,5.0,0.007,True,True
 2026-12-24T05:53:15+00:00,nba-gsw-lac-2026-12-23,over_ladder,nba-gsw-lac-2026-12-23-total-239pt5,nba-gsw-lac-2026-12-23-total-237pt5,0.04,0.025,0.015,0.0087,5.0,0.008,True,True
 2026-12-24T05:58:53+00:00,nba-gsw-lac-2026-12-23,over_ladder,nba-gsw-lac-2026-12-23-total-239pt5,nba-gsw-lac-2026-12-23-total-237pt5,0.03,0.025,0.005,-0.0003,5.0,,,
+2026-12-24T16:26:28+00:00,egy1-eis-zef-2026-12-24-more-markets,over_ladder,egy1-eis-zef-2026-12-24-first-half-total-1pt5,egy1-eis-zef-2026-12-24-first-half-total-0pt5,0.005,0.003,0.002,0.0012,20.8,0.002,True,True
+2026-12-24T16:26:55+00:00,egy1-eis-zef-2026-12-24-more-markets,over_ladder,egy1-eis-zef-2026-12-24-first-half-total-1pt5,egy1-eis-zef-2026-12-24-first-half-total-0pt5,0.005,0.003,0.002,0.0012,2.1,0.002,True,True
+2026-12-24T16:27:21+00:00,egy1-eis-zef-2026-12-24-more-markets,over_ladder,egy1-eis-zef-2026-12-24-first-half-total-1pt5,egy1-eis-zef-2026-12-24-first-half-total-0pt5,0.005,0.003,0.002,0.0012,2.1,,False,True
