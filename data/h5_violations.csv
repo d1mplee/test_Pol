@@ -110425,3 +110425,10 @@ ts,event_slug,check,strong_slug,weak_slug,bid_strong,ask_weak,gross_gap,net_gap,
 2026-12-25T03:59:33+00:00,nfl-hou-phi-2026-12-25,over_ladder,nfl-hou-phi-2026-12-25-total-28pt5,nfl-hou-phi-2026-12-25-total-26pt5,0.51,0.5,0.01,-0.005,647.0,,,
 2026-12-25T04:03:30+00:00,nfl-hou-phi-2026-12-25,over_ladder,nfl-hou-phi-2026-12-25-4q-total-7pt5,nfl-hou-phi-2026-12-25-4q-total-6pt5,0.36,0.35,0.01,-0.005,21.0,,,
 2026-12-25T09:28:07+00:00,bkkbl-seo-seo2-2026-12-25,spread_implies_ml,bkkbl-seo-seo2-2026-12-25-spread-home-3pt5,bkkbl-seo-seo2-2026-12-25,0.016,0.01,0.006,0.0034,10.0,-0.054,False,True
+2026-12-25T17:08:09+00:00,mar1-kaa-fus-2026-12-25-more-markets,over_ladder,mar1-kaa-fus-2026-12-25-total-5pt5,mar1-kaa-fus-2026-12-25-total-4pt5,0.002,0.001,0.001,0.0007,5.0,0.001,True,True
+2026-12-25T17:08:36+00:00,mar1-kaa-fus-2026-12-25-more-markets,over_ladder,mar1-kaa-fus-2026-12-25-total-5pt5,mar1-kaa-fus-2026-12-25-total-4pt5,0.002,0.001,0.001,0.0007,5.0,0.001,True,True
+2026-12-25T17:09:03+00:00,mar1-kaa-fus-2026-12-25-more-markets,over_ladder,mar1-kaa-fus-2026-12-25-total-5pt5,mar1-kaa-fus-2026-12-25-total-4pt5,0.002,0.001,0.001,0.0007,5.0,0.001,True,True
+2026-12-25T17:09:30+00:00,mar1-kaa-fus-2026-12-25-more-markets,over_ladder,mar1-kaa-fus-2026-12-25-total-5pt5,mar1-kaa-fus-2026-12-25-total-4pt5,0.002,0.001,0.001,0.0007,5.0,0.001,True,True
+2026-12-25T17:09:57+00:00,mar1-kaa-fus-2026-12-25-more-markets,over_ladder,mar1-kaa-fus-2026-12-25-total-5pt5,mar1-kaa-fus-2026-12-25-total-4pt5,0.002,0.001,0.001,0.0007,5.0,0.001,True,True
+2026-12-25T17:10:25+00:00,mar1-kaa-fus-2026-12-25-more-markets,over_ladder,mar1-kaa-fus-2026-12-25-total-5pt5,mar1-kaa-fus-2026-12-25-total-4pt5,0.002,0.001,0.001,0.0007,5.0,0.001,True,True
+2026-12-25T17:10:52+00:00,mar1-kaa-fus-2026-12-25-more-markets,over_ladder,mar1-kaa-fus-2026-12-25-total-5pt5,mar1-kaa-fus-2026-12-25-total-4pt5,0.002,0.001,0.001,0.0007,5.0,0.001,True,True
