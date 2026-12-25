@@ -110424,3 +110424,4 @@ ts,event_slug,check,strong_slug,weak_slug,bid_strong,ask_weak,gross_gap,net_gap,
 2026-12-25T03:15:39+00:00,cfb-sdst-unlv-2026-12-24,cover_ladder,cfb-sdst-unlv-2026-12-24-spread-home-6pt5,cfb-sdst-unlv-2026-12-24-spread-home-2pt5,0.991,0.99,0.001,-0.0009,21.1,,,
 2026-12-25T03:59:33+00:00,nfl-hou-phi-2026-12-25,over_ladder,nfl-hou-phi-2026-12-25-total-28pt5,nfl-hou-phi-2026-12-25-total-26pt5,0.51,0.5,0.01,-0.005,647.0,,,
 2026-12-25T04:03:30+00:00,nfl-hou-phi-2026-12-25,over_ladder,nfl-hou-phi-2026-12-25-4q-total-7pt5,nfl-hou-phi-2026-12-25-4q-total-6pt5,0.36,0.35,0.01,-0.005,21.0,,,
+2026-12-25T09:28:07+00:00,bkkbl-seo-seo2-2026-12-25,spread_implies_ml,bkkbl-seo-seo2-2026-12-25-spread-home-3pt5,bkkbl-seo-seo2-2026-12-25,0.016,0.01,0.006,0.0034,10.0,-0.054,False,True
