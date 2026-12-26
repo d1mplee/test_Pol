@@ -110834,3 +110834,5 @@ ts,event_slug,check,strong_slug,weak_slug,bid_strong,ask_weak,gross_gap,net_gap,
 2026-12-26T03:36:30+00:00,nba-okc-min-2026-12-25,over_ladder,nba-okc-min-2026-12-25-total-224pt5,nba-okc-min-2026-12-25-total-221pt5,0.07,0.05,0.02,0.0087,0.0,,False,True
 2026-12-26T03:36:30+00:00,nba-okc-min-2026-12-25,over_ladder,nba-okc-min-2026-12-25-total-224pt5,nba-okc-min-2026-12-25-total-222pt5,0.07,0.01,0.06,0.0525,0.0,,False,True
 2026-12-26T03:36:30+00:00,nba-okc-min-2026-12-25,over_ladder,nba-okc-min-2026-12-25-total-224pt5,nba-okc-min-2026-12-25-total-223pt5,0.07,0.01,0.06,0.0525,0.0,,False,True
+2026-12-26T06:03:17+00:00,nba-den-gsw-2026-12-25,over_ladder,nba-den-gsw-2026-12-25-total-232pt5,nba-den-gsw-2026-12-25-total-228pt5,0.02,0.01,0.01,0.007,3.0,0.01,True,True
+2026-12-26T06:03:17+00:00,nba-den-gsw-2026-12-25,over_ladder,nba-den-gsw-2026-12-25-total-234pt5,nba-den-gsw-2026-12-25-total-228pt5,0.02,0.01,0.01,0.007,30.0,0.01,True,True
