@@ -110954,3 +110954,8 @@ ts,event_slug,check,strong_slug,weak_slug,bid_strong,ask_weak,gross_gap,net_gap,
 2026-12-27T02:30:42+00:00,nba-phx-dal-2026-12-26,over_ladder,nba-phx-dal-2026-12-26-total-250pt5,nba-phx-dal-2026-12-26-total-248pt5,0.012,0.009,0.003,0.0009,5.0,-0.002,False,True
 2026-12-27T05:51:38+00:00,nba-mem-lac-2026-12-26,over_ladder,nba-mem-lac-2026-12-26-total-235pt5,nba-mem-lac-2026-12-26-total-231pt5,0.03,0.01,0.02,0.0161,5.0,0.02,True,True
 2026-12-27T05:52:04+00:00,nba-mem-lac-2026-12-26,over_ladder,nba-mem-lac-2026-12-26-total-235pt5,nba-mem-lac-2026-12-26-total-231pt5,0.03,0.01,0.02,0.0161,5.0,0.01,True,True
+2026-12-27T14:50:21+00:00,epl-cov-che-2026-12-27-more-markets,cover_ladder,epl-cov-che-2026-12-27-spread-home-5pt5,epl-cov-che-2026-12-27-spread-home-1pt5,0.01,0.008,0.002,0.0002,42.0,0.002,True,True
+2026-12-27T14:50:21+00:00,epl-cov-che-2026-12-27-more-markets,cover_ladder,epl-cov-che-2026-12-27-spread-home-5pt5,epl-cov-che-2026-12-27-spread-home-2pt5,0.01,0.008,0.002,0.0002,86.8,0.002,True,True
+2026-12-27T14:50:48+00:00,epl-cov-che-2026-12-27-more-markets,cover_ladder,epl-cov-che-2026-12-27-spread-home-5pt5,epl-cov-che-2026-12-27-spread-home-1pt5,0.01,0.008,0.002,0.0002,42.0,0.002,True,True
+2026-12-27T14:50:48+00:00,epl-cov-che-2026-12-27-more-markets,cover_ladder,epl-cov-che-2026-12-27-spread-home-5pt5,epl-cov-che-2026-12-27-spread-home-2pt5,0.01,0.008,0.002,0.0002,86.8,0.002,True,True
+2026-12-27T14:51:15+00:00,epl-cov-che-2026-12-27-more-markets,cover_ladder,epl-cov-che-2026-12-27-spread-home-5pt5,epl-cov-che-2026-12-27-spread-home-1pt5,0.01,0.008,0.002,0.0002,42.0,0.002,True,True
