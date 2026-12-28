@@ -111104,3 +111104,9 @@ ts,event_slug,check,strong_slug,weak_slug,bid_strong,ask_weak,gross_gap,net_gap,
 2026-12-28T01:45:58+00:00,nba-por-det-2026-12-27,spread_implies_ml,nba-por-det-2026-12-27-spread-home-1pt5,nba-por-det-2026-12-27,0.989,0.988,0.001,-0.0013,20.0,,,
 2026-12-28T01:57:25+00:00,nba-por-det-2026-12-27,spread_implies_ml,nba-por-det-2026-12-27-spread-home-1pt5,nba-por-det-2026-12-27,0.997,0.996,0.001,0.0003,5.0,-0.015,False,True
 2026-12-28T01:58:32+00:00,nba-por-det-2026-12-27,spread_implies_ml,nba-por-det-2026-12-27-spread-home-1pt5,nba-por-det-2026-12-27,0.995,0.994,0.001,-0.0001,20.0,,,
+2026-12-28T19:19:29+00:00,cfb-army-vtech-2026-12-28,spread_implies_ml,cfb-army-vtech-2026-12-28-spread-away-1pt5,cfb-army-vtech-2026-12-28,0.69,0.68,0.01,-0.005,596.0,,,
+2026-12-28T19:39:14+00:00,cfb-army-vtech-2026-12-28,spread_implies_ml,cfb-army-vtech-2026-12-28-spread-home-0pt5,cfb-army-vtech-2026-12-28,0.31,0.3,0.01,-0.005,16.1,,,
+2026-12-28T20:57:57+00:00,cfb-army-vtech-2026-12-28,spread_implies_ml,cfb-army-vtech-2026-12-28-spread-away-1pt5,cfb-army-vtech-2026-12-28,0.92,0.914,0.006,-0.0089,53.3,,,
+2026-12-28T21:06:15+00:00,cfb-army-vtech-2026-12-28,spread_implies_ml,cfb-army-vtech-2026-12-28-spread-away-1pt5,cfb-army-vtech-2026-12-28,0.95,0.949,0.001,-0.0086,44.0,,,
+2026-12-28T21:11:27+00:00,cfb-army-vtech-2026-12-28,over_ladder,cfb-army-vtech-2026-12-28-total-45pt5,cfb-army-vtech-2026-12-28-total-41pt5,0.99,0.989,0.001,-0.0011,30.0,,,
+2026-12-28T21:15:58+00:00,cfb-army-vtech-2026-12-28,spread_implies_ml,cfb-army-vtech-2026-12-28-spread-home-0pt5,cfb-army-vtech-2026-12-28,0.01,0.007,0.003,0.0013,136.2,-0.006,False,True
