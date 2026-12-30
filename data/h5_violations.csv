@@ -111328,3 +111328,14 @@ ts,event_slug,check,strong_slug,weak_slug,bid_strong,ask_weak,gross_gap,net_gap,
 2026-12-30T03:55:38+00:00,nba-bkn-por-2026-12-29,cover_ladder,nba-bkn-por-2026-12-29-spread-home-17pt5,nba-bkn-por-2026-12-29-spread-home-15pt5,0.53,0.49,0.04,0.025,0.1,0.04,True,True
 2026-12-30T03:56:04+00:00,nba-bkn-por-2026-12-29,cover_ladder,nba-bkn-por-2026-12-29-spread-home-17pt5,nba-bkn-por-2026-12-29-spread-home-15pt5,0.53,0.49,0.04,0.025,0.1,0.04,True,True
 2026-12-30T03:56:30+00:00,nba-bkn-por-2026-12-29,cover_ladder,nba-bkn-por-2026-12-29-spread-home-17pt5,nba-bkn-por-2026-12-29-spread-home-15pt5,0.53,0.49,0.04,0.025,0.1,-0.08,False,True
+2026-12-30T17:41:29+00:00,cfb-lou-aubrn-2026-12-30,spread_implies_ml,cfb-lou-aubrn-2026-12-30-spread-home-0pt5,cfb-lou-aubrn-2026-12-30,0.84,0.83,0.01,-0.005,6.0,,,
+2026-12-30T17:59:47+00:00,cfb-lou-aubrn-2026-12-30,spread_implies_ml,cfb-lou-aubrn-2026-12-30-spread-home-0pt5,cfb-lou-aubrn-2026-12-30,0.81,0.78,0.03,0.015,6.2,0.03,True,True
+2026-12-30T18:13:16+00:00,cfb-lou-aubrn-2026-12-30,cover_ladder,cfb-lou-aubrn-2026-12-30-spread-home-12pt5,cfb-lou-aubrn-2026-12-30-spread-home-10pt5,0.46,0.45,0.01,-0.005,220.0,,,
+2026-12-30T18:13:16+00:00,cfb-lou-aubrn-2026-12-30,cover_ladder,cfb-lou-aubrn-2026-12-30-spread-home-12pt5,cfb-lou-aubrn-2026-12-30-spread-home-11pt5,0.46,0.44,0.02,0.005,319.0,0.02,True,True
+2026-12-30T18:14:03+00:00,cfb-lou-aubrn-2026-12-30,spread_implies_ml,cfb-lou-aubrn-2026-12-30-spread-home-0pt5,cfb-lou-aubrn-2026-12-30,0.82,0.81,0.01,-0.005,6.1,,,
+2026-12-30T18:45:43+00:00,cfb-lou-aubrn-2026-12-30,cover_ladder,cfb-lou-aubrn-2026-12-30-spread-home-9pt5,cfb-lou-aubrn-2026-12-30-spread-home-8pt5,0.77,0.76,0.01,-0.005,41.0,,,
+2026-12-30T18:46:04+00:00,cfb-lou-aubrn-2026-12-30,cover_ladder,cfb-lou-aubrn-2026-12-30-spread-home-13pt5,cfb-lou-aubrn-2026-12-30-spread-home-12pt5,0.69,0.68,0.01,-0.005,31.0,,,
+2026-12-30T18:46:25+00:00,cfb-lou-aubrn-2026-12-30,cover_ladder,cfb-lou-aubrn-2026-12-30-spread-home-11pt5,cfb-lou-aubrn-2026-12-30-spread-home-10pt5,0.73,0.72,0.01,-0.005,35.0,,,
+2026-12-30T18:46:25+00:00,cfb-lou-aubrn-2026-12-30,cover_ladder,cfb-lou-aubrn-2026-12-30-spread-home-13pt5,cfb-lou-aubrn-2026-12-30-spread-home-10pt5,0.74,0.72,0.02,0.005,35.0,-0.02,False,True
+2026-12-30T18:46:25+00:00,cfb-lou-aubrn-2026-12-30,cover_ladder,cfb-lou-aubrn-2026-12-30-spread-home-13pt5,cfb-lou-aubrn-2026-12-30-spread-home-12pt5,0.74,0.68,0.06,0.045,31.0,0.03,True,True
+2026-12-30T18:46:52+00:00,cfb-lou-aubrn-2026-12-30,cover_ladder,cfb-lou-aubrn-2026-12-30-spread-home-13pt5,cfb-lou-aubrn-2026-12-30-spread-home-12pt5,0.78,0.76,0.02,0.005,0.8,0.03,True,True
